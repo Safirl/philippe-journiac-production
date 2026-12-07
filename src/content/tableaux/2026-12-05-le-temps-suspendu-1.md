@@ -1,5 +1,5 @@
 ---
-title: Le temps suspendu
+title: LE TEMPS SUSPENDU
 image: /images/LE TEMPS SUSPENDU 61X46.jpg
 dimensions: 61 x 46
 for_sale: true
